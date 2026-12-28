@@ -2,10 +2,10 @@
 Contributors: wpclever
 Donate link: https://wpclever.net
 Tags: woocommerce, wpc, shipping bar, shipping, free shipping
-Tested up to: 7.1
-Stable tag: 2.0.2
+Tested up to: 7.2
+Stable tag: 2.0.3
 License: GPLv2 or later
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Encourage customers to increase their order value to be qualified for free shipping with a beautiful customizable bar.
 
@@ -50,6 +50,9 @@ Please try other plugins from us:
 4. Done!
 
 == Changelog ==
+
+= 2.0.3 =
+* Updated: Compatible with WP 7.2 & Woo 11.4
 
 = 2.0.2 =
 * Added: Show the free shipping bar on the Cart/Checkout blocks
